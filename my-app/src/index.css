@@ -1,0 +1,85 @@
+body {
+    font-size: 24 px;
+    line-height: 1.5;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+    cursor: pointer;
+}
+
+#main {
+    display: flex;
+    margin: 20 px;
+}
+
+#menu {
+    margin-right: 50 px;
+    padding-top: 50 px;
+    padding-right: 50 px;
+    border-right: 2 px solid lightgray;
+    font-weight: bold;
+}
+
+#main-page {
+    max-width: 600 px;
+}
+
+select,
+textarea,
+input,
+button {
+    font-size: 18 px;
+}
+
+form {
+    margin-bottom: 20 px;
+    border-bottom: 2 px solid lightgray;
+    padding-bottom: 10 px;
+}
+
+form p {
+    margin: 5 px;
+}
+
+.products-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-excerpt {
+    margin-top: 30 px;
+    border: 1 px solid gray;
+    border-radius: 5 px;
+    padding: 10 px;
+}
+
+.link-btn {
+    border: 1.5 px solid gray;
+    border-radius: 10 px;
+    background-color: coral;
+    color: black;
+    padding: 1 px 12 px 1 px 12 px;
+}
+
+.reaction-button {
+    margin-right: 10 px;
+    margin-bottom: 10 px;
+}
